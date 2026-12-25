@@ -66,4 +66,5 @@ The [source and license notes](NOTICE.md) identify the sources and compatibility
 [Zenodo v1](https://zenodo.org/records/25074217) · 11 December 2026<br>
 [Zenodo v2](https://zenodo.org/records/25620114) · 25 December 2026<br>
 [Zenodo v3](https://zenodo.org/records/25626968) · 25 December 2026<br>
-[Zenodo v4](https://zenodo.org/records/25632062) · 25 December 2026
+[Zenodo v4](https://zenodo.org/records/25632062) · 25 December 2026<br>
+[Zenodo v5](https://zenodo.org/records/25632850) · 25 December 2026

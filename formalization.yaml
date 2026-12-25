@@ -52,6 +52,16 @@ sources:
 - title: Finiteness in the generalized Brocard–Ramanujan problem
   authors:
   - Adam Henriksson
+  id: doi:10.5281/zenodo.25632850
+  location: https://zenodo.org/records/25632850
+  type: paper
+  relationship: background
+  author_endorsement: participated
+  license: CC-BY-4.0
+  note: Version 5, 25 December 2026. The statements and proofs here follow version 4.
+- title: Finiteness in the generalized Brocard–Ramanujan problem
+  authors:
+  - Adam Henriksson
   id: doi:10.5281/zenodo.25626968
   location: https://zenodo.org/records/25626968
   type: paper
