@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BrocardRamanujan.factorial_finiteness",
+    "BrocardRamanujan.classical_finiteness",
+    "BrocardRamanujan.factorial_distance",
+    "BrocardRamanujan.bounded_distance",
+    "BrocardRamanujan.factorial_minimum",
+    "BrocardRamanujan.minimizing_pairs",
+    "BrocardRamanujan.two_per_error",
+    "BrocardRamanujan.factorial_rigidity",
+    "BrocardRamanujan.shifted_minimum",
+    "BrocardRamanujan.infinitely_many_products",
+    "BrocardRamanujan.monic_quadratic_minimum"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
